@@ -30,7 +30,7 @@ export default function SuccessPage() {
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
           <div>
             <p className="font-dojo text-sm uppercase tracking-[0.18em] text-gold">Sacred Seal Created</p>
-            <h1 className="mt-2 text-3xl font-dojo">Your scroll is bound.</h1>
+            <h1 className="mt-2 text-3xl font-dojo font-extrabold">Your scroll is bound.</h1>
             <p className="mt-2 text-ink/70">Share the sealed link before the timer ring runs out.</p>
           </div>
           <SealStampAnimation label="Sealed" />
@@ -43,7 +43,7 @@ export default function SuccessPage() {
             <button
               type="button"
               onClick={copyLink}
-              className="w-12 h-12 rounded-full bg-vermillion text-white font-dojo shadow-stamp text-xs"
+              className="w-12 h-12 rounded-full bg-vermillion text-white font-dojo font-bold shadow-stamp text-xs"
             >
               {copied ? "Done" : "Copy"}
             </button>

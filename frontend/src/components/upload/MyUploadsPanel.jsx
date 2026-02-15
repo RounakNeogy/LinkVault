@@ -4,7 +4,7 @@ export default function MyUploadsPanel({ items, loading, error, onDelete }) {
   return (
     <section className="bg-parchment border border-[#d8cab2] rounded-2xl p-6 shadow-[0_12px_36px_rgba(31,31,31,0.08)]">
       <p className="font-dojo text-xs uppercase tracking-[0.18em] text-gold">Archive</p>
-      <h2 className="text-xl font-dojo text-ink mt-1">My Scrolls</h2>
+      <h2 className="text-xl font-dojo font-bold text-ink mt-1">My Scrolls</h2>
       {loading && <p className="mt-3 text-sm text-ink/60">Loading...</p>}
       {error && <p className="mt-3 text-sm text-vermillion">{error}</p>}
       {!loading && !error && items.length === 0 && (

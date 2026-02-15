@@ -76,7 +76,7 @@ export default function ViewPage() {
           <div className="h-9 rounded-full border border-[#8b5f3d] bg-gradient-to-b from-[#d7be9a] to-[#c59f72] shadow-[inset_0_2px_3px_rgba(255,255,255,0.45)]" />
           <div className="rounded-b-md border-x border-[#8b5f3d] bg-[#f5efe6] px-7 py-8 shadow-[0_16px_44px_rgba(31,31,31,0.16)]">
             <p className="font-dojo text-sm uppercase tracking-[0.22em] text-gold text-center">Retrieval</p>
-            <h1 className="mt-2 text-4xl font-dojo text-center">Secret Scroll</h1>
+            <h1 className="mt-2 text-4xl font-dojo font-extrabold text-center">Secret Scroll</h1>
             <p className="text-sm text-ink/70 mt-2 text-center">ID: {publicId}</p>
 
             {state.status === "loading" && <p className="mt-8 text-center">Unrolling scroll...</p>}

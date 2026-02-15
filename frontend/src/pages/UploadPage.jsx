@@ -90,7 +90,7 @@ export default function UploadPage() {
 
           <div className="rounded-xl border border-[#d8cab2] bg-gradient-to-b from-[#f7f1e8] to-[#f3eadf] px-5 py-6 md:px-7 md:py-7">
             <p className="font-dojo text-xs uppercase tracking-[0.2em] text-gold">LinkVault</p>
-            <h1 className="mt-1 text-2xl font-dojo text-ink">Seal a Scroll</h1>
+            <h1 className="mt-1 text-2xl font-dojo font-extrabold text-ink">Seal a Scroll</h1>
             <p className="mt-1 text-sm text-ink/65">
               Write a secret scroll or upload a file, then seal it with your hanko.
             </p>

@@ -13,7 +13,7 @@ export default function AuthFormCard({ mode = "login", loading, error, onSubmit 
   return (
     <section className="max-w-2xl mx-auto rounded-2xl border border-[#ccb893] bg-[rgba(247,239,227,0.85)] p-7 shadow-[0_14px_36px_rgba(31,31,31,0.12)]">
       <p className="font-dojo text-xs uppercase tracking-[0.2em] text-gold">LinkVault Account</p>
-      <h1 className="mt-1 text-3xl font-dojo text-ink">{isLogin ? "Login" : "Register"}</h1>
+      <h1 className="mt-1 text-3xl font-dojo font-extrabold text-ink">{isLogin ? "Login" : "Register"}</h1>
       <p className="mt-1 text-sm text-ink/65">
         {isLogin ? "Access your sealed scroll archive." : "Create an account to manage your scrolls."}
       </p>
@@ -40,7 +40,7 @@ export default function AuthFormCard({ mode = "login", loading, error, onSubmit 
         <button
           type="submit"
           disabled={loading}
-          className="px-6 py-3 rounded-md bg-vermillion text-white text-lg font-dojo shadow-stamp disabled:opacity-60"
+          className="px-6 py-3 rounded-md bg-vermillion text-white text-lg font-dojo font-bold shadow-stamp disabled:opacity-60"
         >
           {loading ? "Please wait..." : isLogin ? "Login" : "Create account"}
         </button>

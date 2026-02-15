@@ -9,8 +9,8 @@ export default {
         gold: "#C6A75E"
       },
       fontFamily: {
-        dojo: ["Georgia", "Times New Roman", "serif"],
-        body: ["Space Grotesk", "system-ui", "-apple-system", "sans-serif"]
+        dojo: ["Nunito", "Trebuchet MS", "Segoe UI", "sans-serif"],
+        body: ["Nunito", "Trebuchet MS", "Segoe UI", "sans-serif"]
       },
       boxShadow: {
         stamp: "0 6px 0 rgba(90, 17, 19, 0.45), 0 10px 24px rgba(31, 31, 31, 0.15)"

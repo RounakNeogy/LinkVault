@@ -3,7 +3,7 @@ import { Link, NavLink, useNavigate } from "react-router-dom";
 import { useAuthContext } from "../context/AuthContext.jsx";
 
 function authLinkClass({ isActive }) {
-  return `min-w-[118px] text-center px-4 py-2 rounded-full border text-sm font-medium transition-colors ${
+  return `min-w-[118px] text-center px-4 py-2 rounded-full border text-sm font-bold transition-colors ${
     isActive
       ? "bg-white text-[#bc2f32] border-white"
       : "border-white/65 text-white bg-white/10 hover:bg-white/20"
@@ -56,7 +56,7 @@ export default function Navbar() {
         ))}
       </div>
       <div className="relative w-full h-14 px-6 flex items-center justify-between gap-4">
-        <Link to="/" className="font-dojo text-3xl leading-none text-white relative z-10">
+        <Link to="/" className="font-dojo font-bold text-3xl leading-none text-white relative z-10">
           LinkVault
         </Link>
         {isAuthenticated ? (
@@ -71,7 +71,7 @@ export default function Navbar() {
             <button
               type="button"
               onClick={handleLogout}
-              className="px-3 py-1.5 rounded-md bg-white text-[#8f1f25] text-sm font-dojo"
+              className="px-3 py-1.5 rounded-md bg-white text-[#8f1f25] text-sm font-dojo font-bold"
             >
               Logout
             </button>
