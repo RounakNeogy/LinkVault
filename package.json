@@ -1,0 +1,14 @@
+{
+  "name": "linkvault",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "start": "npm run dev",
+    "dev": "sh -c 'trap \"kill 0\" INT TERM EXIT; npm run dev:backend & npm run dev:frontend'",
+    "dev:frontend": "npm --workspace frontend run dev",
+    "dev:backend": "npm --workspace backend run dev"
+  }
+}

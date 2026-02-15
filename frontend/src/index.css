@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  color: #1f1f1f;
+  background-color: #f5efe6;
+}
+
+body {
+  margin: 0;
+  position: relative;
+  min-height: 100vh;
+  background-color: #f5efe6;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 1;
+  background-image:
+    linear-gradient(rgba(245, 239, 230, 0.82), rgba(245, 239, 230, 0.82)),
+    url("/background_image.jpeg");
+  background-size: 112% auto;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+@media (max-width: 900px) {
+  body::before {
+    background-size: cover;
+    background-position: center;
+  }
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+}
+
+pre, code, textarea, .font-mono {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+@keyframes hanko-stamp {
+  0% {
+    transform: translateY(0) scale(1);
+  }
+  55% {
+    transform: translateY(4px) scale(0.95);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes seal-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.7) rotate(-8deg);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.06) rotate(1deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0);
+  }
+}
+
+@keyframes scroll-unroll {
+  0% {
+    opacity: 0;
+    transform: translateY(16px) scaleY(0.9);
+    transform-origin: top;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scaleY(1);
+  }
+}
+
+@keyframes ash-fade {
+  0% {
+    opacity: 0;
+    filter: blur(2px);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0);
+  }
+}
+
+.animate-hanko-stamp {
+  animation: hanko-stamp 240ms ease-out;
+}
+
+.animate-seal-pop {
+  animation: seal-pop 420ms ease-out both;
+}
+
+.animate-scroll-unroll {
+  animation: scroll-unroll 420ms ease-out both;
+}
+
+.animate-ash-fade {
+  animation: ash-fade 520ms ease-out both;
+}
